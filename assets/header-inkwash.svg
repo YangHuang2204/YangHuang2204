@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 300" width="850" height="300" role="img" aria-label="huang_2204 Ink-Wash Header">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 300" width="850" height="300" role="img" aria-label="Hoang · 墨 Ink-Wash Header">
   <defs>
     <!-- Scroll Sky Background -->
     <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
@@ -194,8 +194,8 @@
       </text>
 
       <!-- Main Display Name -->
-      <text x="0" y="144" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="2" fill="#EDE4D3">
-        huang_2204
+      <text x="0" y="144" text-anchor="middle" font-family="'Noto Serif SC', 'Songti SC', Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" letter-spacing="2" fill="#EDE4D3">
+        Hoang · 墨
       </text>
 
       <!-- Brush Accent Line -->

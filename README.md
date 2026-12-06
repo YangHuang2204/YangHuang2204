@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header-inkwash.svg" width="100%" alt="huang_2204 Ink-Wash Header" />
+<img src="./assets/header-inkwash.svg" width="100%" alt="Hoang · 墨 Ink-Wash Header" />
 
 <br />
 
@@ -124,5 +124,5 @@
 <br />
 
 <div align="center">
-  <img src="./assets/footer-inkwash.svg" width="100%" alt="huang_2204 Ink-Wash Footer" />
+  <img src="./assets/footer-inkwash.svg" width="100%" alt="Hoang · 墨 Ink-Wash Footer" />
 </div>
