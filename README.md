@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="./assets/header-inkwash.svg" width="100%" alt="Hoang · 墨 Ink-Wash Header" />
+<img src="./assets/header-inkwash.svg" width="100%" alt="Huang · 墨 Ink-Wash Header" />
 
 <br />
 
-<a href="https://github.com/duonghoang2204a-png">
+<a href="https://github.com/YangHuang2204">
   <img src="https://readme-typing-svg.demolab.com?font=Georgia&weight=600&size=21&duration=3200&pause=1100&color=D4AF37&center=true&vCenter=true&width=720&lines=Game+Designer+%7C+Vibe+Coder+%7C+%E6%B0%B4%E5%A2%A8%E5%B1%B1%E6%B2%B3;Unreal+Engine+5+%E2%80%A2+Worlds+%E2%80%A2+AI+Workflows;Ki%E1%BA%BFn+t%E1%BA%A1o+th%E1%BA%BF+gi%E1%BB%9Bi+game+b%E1%BA%B1ng+%C3%9D+t%C6%B0%E1%BB%9Fng+%26+AI" alt="Typing SVG" />
 </a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=duonghoang2204a-png&label=SCROLL+VIEWS&color=c83e37&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=YangHuang2204&label=SCROLL+VIEWS&color=c83e37&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/badge/Role-Game_Designer-1E2733?style=for-the-badge&labelColor=5B9A8B&color=1E2733" alt="Game Designer" />
   <img src="https://img.shields.io/badge/Style-Vibe_Coder-1E2733?style=for-the-badge&labelColor=D4AF37&color=1E2733" alt="Vibe Coder" />
   <img src="https://img.shields.io/badge/Aesthetic-%E6%B0%B4%E5%A2%A8%E7%94%BB_Shui_Mo-1E2733?style=for-the-badge&labelColor=C83E37&color=1E2733" alt="Shui-Mo Aesthetic" />
@@ -89,12 +89,12 @@
 <div align="center">
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=duonghoang2204a-png&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=d4af37&text_color=ede4d3&icon_color=c83e37&border_color=3a4659" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=duonghoang2204a-png&layout=compact&bg_color=0d1117&title_color=d4af37&text_color=ede4d3&border_color=3a4659" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api?username=YangHuang2204&show_icons=true&include_all_commits=true&bg_color=0d1117&title_color=d4af37&text_color=ede4d3&icon_color=c83e37&border_color=3a4659" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YangHuang2204&layout=compact&bg_color=0d1117&title_color=d4af37&text_color=ede4d3&border_color=3a4659" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=duonghoang2204a-png&background=0d1117&border=3a4659&stroke=3a4659&ring=c83e37&fire=d4af37&currStreakNum=ede4d3&sideNums=ede4d3&currStreakLabel=5b9a8b&sideLabels=5b9a8b&dates=c9bfa9" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=YangHuang2204&background=0d1117&border=3a4659&stroke=3a4659&ring=c83e37&fire=d4af37&currStreakNum=ede4d3&sideNums=ede4d3&currStreakLabel=5b9a8b&sideLabels=5b9a8b&dates=c9bfa9" alt="GitHub Streak" />
 </p>
 
 </div>
@@ -102,13 +102,13 @@
 ## 🏮 Trophies · Ấn Ký Thành Tựu
 
 <div align="center">
-  <img src="https://github-profile-trophy-eight.vercel.app/?username=duonghoang2204a-png&theme=darkhub&row=1&column=6&margin-w=10&margin-h=10" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy-eight.vercel.app/?username=YangHuang2204&theme=darkhub&row=1&column=6&margin-w=10&margin-h=10" alt="GitHub Trophies" />
 </div>
 
 ## 🌊 Activity Flow · Dòng Chảy Hoạt Động
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=duonghoang2204a-png&theme=github_dark" alt="Profile Summary & Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YangHuang2204&theme=github_dark" alt="Profile Summary & Activity Graph" />
 </div>
 
 <div align="center">
@@ -118,11 +118,11 @@
 ## 🐉 Ink Dragon · Xích Xà Thực Mặc
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/duonghoang2204a-png/duonghoang2204a-png/output/github-snake-inkwash.svg" width="100%" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/YangHuang2204/YangHuang2204/output/github-snake-inkwash.svg" width="100%" alt="Contribution Snake" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="./assets/footer-inkwash.svg" width="100%" alt="Hoang · 墨 Ink-Wash Footer" />
+  <img src="./assets/footer-inkwash.svg" width="100%" alt="Huang · 墨 Ink-Wash Footer" />
 </div>
