@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 240" width="850" height="240" role="img" aria-label="Craft &amp; Arsenal">
+  <defs>
+    <radialGradient id="craftGlow" cx="50%" cy="54%" r="50%">
+      <stop offset="0%" stop-color="#1E2836" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="vRule" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0" />
+      <stop offset="25%" stop-color="#D4AF37" stop-opacity="0.32" />
+      <stop offset="75%" stop-color="#5B9A8B" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="topInkLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3A4659" stop-opacity="0" />
+      <stop offset="28%" stop-color="#3A4659" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#D4AF37" stop-opacity="0.65" />
+      <stop offset="72%" stop-color="#3A4659" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#3A4659" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="sealCraft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D1433C" />
+      <stop offset="100%" stop-color="#9A2823" />
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="425" cy="130" rx="380" ry="96" fill="url(#craftGlow)" />
+
+  <!-- Top Organic Hairline & Chapter Tag -->
+  <path d="M 110,12 C 280,10 570,14 740,12 C 570,14.8 280,11 110,12 Z" fill="url(#topInkLine)" opacity="0.8" />
+  <text x="425" y="42" text-anchor="middle" font-family="'Noto Serif SC', Georgia, serif" font-size="11.5" letter-spacing="3.5" fill="#5B9A8B" opacity="0.92">
+    二 · 器 与 技 · C R A F T &amp; A R S E N A L
+  </text>
+
+  <!-- Column 1: GAME DESIGN -->
+  <g transform="translate(155, 76)">
+    <text x="0" y="0" text-anchor="middle" font-family="'Noto Serif SC', Georgia, serif" font-size="13.5" font-weight="600" letter-spacing="1.6" fill="#D4AF37">
+      造 境 · GAME DESIGN
+    </text>
+    <text x="0" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#7D8794">
+      Thiết kế thế giới &amp; cơ chế
+    </text>
+
+    <g transform="translate(-76, 42)" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="13" fill="#EDE4D3">
+      <circle cx="0" cy="-4.5" r="2.6" fill="#C83E37">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="3.6s" repeatCount="indefinite" />
+      </circle>
+      <text x="14" y="0">Unreal Engine 5</text>
+
+      <circle cx="0" cy="23.5" r="2.2" fill="#D4AF37" opacity="0.85" />
+      <text x="14" y="28">Combat &amp; Core Loops</text>
+
+      <circle cx="0" cy="51.5" r="2.2" fill="#5B9A8B" opacity="0.9" />
+      <text x="14" y="56">2.5D / 3D Worlds</text>
+
+      <circle cx="0" cy="79.5" r="2.2" fill="#C9BFA9" opacity="0.7" />
+      <text x="14" y="84">Figma &amp; UI Flow</text>
+    </g>
+  </g>
+
+  <!-- Vertical Tapered Divider 1 -->
+  <rect x="292" y="68" width="1.2" height="140" fill="url(#vRule)" />
+
+  <!-- Column 2: VIBE CODING -->
+  <g transform="translate(425, 76)">
+    <text x="0" y="0" text-anchor="middle" font-family="'Noto Serif SC', Georgia, serif" font-size="13.5" font-weight="600" letter-spacing="1.6" fill="#D4AF37">
+      乘 风 · VIBE CODING
+    </text>
+    <text x="0" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#7D8794">
+      Lập trình nhanh cùng AI
+    </text>
+
+    <g transform="translate(-76, 42)" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="13" fill="#EDE4D3">
+      <circle cx="0" cy="-4.5" r="2.6" fill="#D4AF37">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.1s" repeatCount="indefinite" />
+      </circle>
+      <text x="14" y="0">AI-Native Workflows</text>
+
+      <circle cx="0" cy="23.5" r="2.2" fill="#5B9A8B" opacity="0.9" />
+      <text x="14" y="28">Prompt Architecture</text>
+
+      <circle cx="0" cy="51.5" r="2.2" fill="#C83E37" opacity="0.85" />
+      <text x="14" y="56">Rapid Prototyping</text>
+
+      <circle cx="0" cy="79.5" r="2.2" fill="#C9BFA9" opacity="0.7" />
+      <text x="14" y="84">Workflow Automation</text>
+    </g>
+  </g>
+
+  <!-- Vertical Tapered Divider 2 -->
+  <rect x="558" y="68" width="1.2" height="140" fill="url(#vRule)" />
+
+  <!-- Column 3: STACK -->
+  <g transform="translate(695, 76)">
+    <text x="0" y="0" text-anchor="middle" font-family="'Noto Serif SC', Georgia, serif" font-size="13.5" font-weight="600" letter-spacing="1.6" fill="#D4AF37">
+      利 器 · STACK
+    </text>
+    <text x="0" y="18" text-anchor="middle" font-family="'Segoe UI', sans-serif" font-size="10.5" fill="#7D8794">
+      Ngôn ngữ &amp; công cụ
+    </text>
+
+    <g transform="translate(-68, 42)" font-family="'Segoe UI', 'Noto Sans', sans-serif" font-size="13" fill="#EDE4D3">
+      <circle cx="0" cy="-4.5" r="2.6" fill="#5B9A8B">
+        <animate attributeName="opacity" values="0.55;1;0.55" dur="4.5s" repeatCount="indefinite" />
+      </circle>
+      <text x="14" y="0">C++ &amp; Blueprints</text>
+
+      <circle cx="0" cy="23.5" r="2.2" fill="#D4AF37" opacity="0.85" />
+      <text x="14" y="28">C# &amp; .NET</text>
+
+      <circle cx="0" cy="51.5" r="2.2" fill="#5B9A8B" opacity="0.9" />
+      <text x="14" y="56">TypeScript · Python</text>
+
+      <circle cx="0" cy="79.5" r="2.2" fill="#C83E37" opacity="0.8" />
+      <text x="14" y="84">PowerShell · Git</text>
+    </g>
+  </g>
+
+  <!-- Subtle Crimson Seal Stamp Lower-Right -->
+  <g transform="translate(796, 198)" opacity="0.85">
+    <rect x="0" y="0" width="20" height="20" rx="2.5" fill="url(#sealCraft)" />
+    <rect x="1.8" y="1.8" width="16.4" height="16.4" rx="1.5" fill="none" stroke="#F5E6D3" stroke-opacity="0.42" stroke-width="0.7" />
+    <text x="10" y="14.2" font-family="'Noto Serif SC', 'Songti SC', Georgia, serif" font-size="11.5" font-weight="bold" fill="#FFF3E4" text-anchor="middle">器</text>
+  </g>
+</svg>
